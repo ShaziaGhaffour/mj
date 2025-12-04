@@ -22,8 +22,8 @@ import About from "./pages/About";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/Terms";
 import AdminLogin from "./pages/admin/AdminLogin";
-// import AdminDashboard from "./pages/admin/AdminDashboard";
-import Dashboard from "./pages/admin/dashboard";
+import AdminDashboard from "./pages/admin/AdminDashboard";
+// import Dashboard from "./pages/admin/dashboard";
 import AdminProducts from "./pages/admin/AdminProducts";
 import AdminProductForm from "./pages/admin/AdminProductForm";
 import AdminPromotions from "./pages/admin/AdminPromotions";
@@ -59,8 +59,8 @@ const App = () => {
                   <Route path="/privacy" element={<PrivacyPolicy />} />
                   <Route path="/terms" element={<Terms />} />
                   <Route path="/admin" element={<AdminLogin />} />
-                  {/* <Route path="/admin/dashboard" element={<AdminDashboard />} /> */}
-                  <Route path="/admin/Dashboard" element={<Dashboard />} />
+                  <Route path="/admin/dashboard" element={<AdminDashboard />} />
+                  {/* <Route path="/admin/Dashboard" element={<Dashboard />} /> */}
                   <Route path="/admin/products" element={<AdminProducts />} />
                   <Route path="/admin/add-product" element={<AdminProductForm />} />
                   <Route path="/admin/edit-product/:id" element={<AdminProductForm />} />
